@@ -1,1 +1,1 @@
-Welcome to the assignment2.201811020.seng40 wiki!
+[Test Plan](https://github.com/tugkancinko/assignment2.201811020.seng40/blob/master/EmoTagger_TestPlan.pdf)

@@ -1,7 +1,4 @@
-# EmoTagger Test Plan
-
-
---- Page 1 ---
+— Page 1 —
 
 CANKAYA UNIVERSITY
 COMPUTER ENGINEERING DEPARTMENT
@@ -18,42 +15,37 @@ Serhat Yildiz 202211404
 
 Taha Emre KARATAS 202011025
 
-
---- Page 2 ---
+— Page 2 —
 
 Table of Contents
 
-1. INTRODUCTION. ........ 0.0.0 ccc cc cece ccc ence eee e eee e ee ea eee ea ea eee ease aes
-1.1 Version Control ...
+INTRODUCTION. … 0.0.0 ccc cc cece ccc ence eee e eee e ee ea eee ea ea eee ease aes
+1.1 Version Control …
+1.3 SCOPE 20… eee cece cece cence nent ee enenee eee eee eee eneeeeenes 2
 
-1.3 SCOPE 20... eee cece cece cence nent ee enenee eee eee eee eneeeeenes 2
-
-4. ITEM PASS/FAIL CRITERIA ............ ccc cece ccc ee ence ee ene ene ene ene eneeeeeenees 3
+ITEM PASS/FAIL CRITERIA … ccc cece ccc ee ence ee ene ene ene ene eneeeeeenees 3
 4.1 Exit Criteria
 
-5. REFERENCES............ 0.00 ccc ccc cece cece e eee ee eee nena teens teenies 3
+REFERENCES… 0.00 ccc ccc cece cece e eee ee eee nena teens teenies 3
 
-6. TEST DESIGN SPECIFICATIONS ..............ccceccccec ec enene eee eeeeaeneeeene 4
-6.1 Gamification System.......... 60... cece cece cee ec eee eee eee nent eneaenenenens 4
+TEST DESIGN SPECIFICATIONS …ccceccccec ec enene eee eeeeaeneeeene 4
+6.1 Gamification System… 60… cece cece cee ec eee eee eee nent eneaenenenens 4
 
 6.1.1 Subfeatures to be tested
 
-6.1.2 Test Cases 2.0.0... cece ccc cece eee e eee ene eee ne cent eee e eens eee neenaeees 4
+6.1.2 Test Cases 2.0.0… cece ccc cece eee e eee ene eee ne cent eee e eens eee neenaeees 4
 
-6.2 Form Validation .....................
+6.2 Form Validation …
 6.2.1 Subfeatures to be tested
-6.2.2 Test CaSeS 2.00... c cece cece cece eee eect ence cent ee ee eens ene eee neenaeees
+6.2.2 Test CaSeS 2.00… c cece cece cece eee eect ence cent ee ee eens ene eee neenaeees
 
-6.3 Graphical User Interface (GUI)............... .e cece cece ec ee ee ee ee ee teen teens 5
-6.3.1 Subfeatures to be tested .............c cece ccc e cece scene esse eeeeaenees 5
-6.3.2 Test CaSes 2.0.0... ccc c cece cece eee cece eee tent eee eee ene eeeneenaeees 6
+6.3 Graphical User Interface (GUI)… .e cece cece ec ee ee ee ee ee teen teens 5
+6.3.1 Subfeatures to be tested …c cece ccc e cece scene esse eeeeaenees 5
+6.3.2 Test CaSes 2.0.0… ccc c cece cece eee cece eee tent eee eee ene eeeneenaeees 6
 
+— Page 3 —
 
-
---- Page 3 ---
-
-1. INTRODUCTION
-
+INTRODUCTION
 1.1 Version Control
 
 Version Description of Changes Date
@@ -81,13 +73,11 @@ GUI Graphical User Interface
 ADM Admin Dashboard
 FORM Form Validation
 
-2. FEATURES TO BE TESTED
+FEATURES TO BE TESTED
 e Graphical User Interface (GUI)
-
 e Emotion Annotation Module
 
-
---- Page 4 ---
+— Page 4 —
 
 e Gamification System
 
@@ -100,14 +90,12 @@ e Multi-language Support
 
 e Navigation Bar
 
-3. FEATURES NOT TO BE TESTED
-
+FEATURES NOT TO BE TESTED
 e External API for music recommendation (handled by third-party)
 
 e Payment or donation-related systems (not included in current scope)
 
-4. ITEM PASS/FAIL CRITERIA
-
+ITEM PASS/FAIL CRITERIA
 A test case is considered passed if the actual output matches the expected output
 under the given test conditions. It is failed if any mismatch, error, or unexpected
 behavior is observed.
@@ -118,21 +106,18 @@ e 95% of the test cases passed
 
 e All high and medium priority test cases passed
 
-5. REFERENCES
+REFERENCES
 e EmoTagger_SRS_V1.0, February 2025
-
 e EmoTagger SDD_V1.0, February 2025
 
+— Page 5 —
 
---- Page 5 ---
-
-6. TEST DESIGN SPECIFICATIONS
+TEST DESIGN SPECIFICATIONS
 6.1 Gamification System
 6.1.1 Subfeatures to be Tested
 e Earn Points for Tagging (GAM.POINTS)
 e Unlock Badges (GAM.BADGES)
 e Display Leaderboard (GAM.LBD)
-
 6.1.2 Test Cases
 
 S 5
@@ -159,9 +144,7 @@ e Login Form (FORM.LOGIN)
 
 e Empty and Invalid Fields (FORM.INVALID)
 
-
-
---- Page 6 ---
+— Page 6 —
 
 6.2.2 Test Cases
 
@@ -203,9 +186,7 @@ e View Profile (GUILPROF_BTN)
 
 e Music Player Controls (GUILMUSIC_BTN)
 
-
-
---- Page 7 ---
+— Page 7 —
 
 e Language Switch (GUI.LLANG_BTN)
 
@@ -219,7 +200,7 @@ Description
 Open
 Start Taggi h lick
 GULSTRT_BTN.01 art © ageing High omepage, CC
-Page "Start Tagging"
+Page “Start Tagging”
 button
 Submit Select emotion
 GUI.SUB_BTN.01 . High and click submit
@@ -238,9 +219,7 @@ GULNAV.01 Navigation High bar item and
 Function verify
 redirection
 
-
-
---- Page 8 ---
+— Page 8 —
 
 6.4 Admin Panel
 
@@ -249,8 +228,7 @@ e User Management (ADM.USR)
 e Export Data (ADM.EXPORT)
 e View Statistics (ADM.STATS)
 
-* Review Tag Logs (ADM.REV_TAGS)
-
+Review Tag Logs (ADM.REV_TAGS)
 6.4.2 Test Cases
 
 S ;
@@ -273,11 +251,9 @@ ADM.REV_TAGS.O1 Logs 8 Medium and views
 
 historical tags
 
+— Page 9 —
 
-
---- Page 9 ---
-
-7. DETAILED TEST CASES
+DETAILED TEST CASES
 7.1 ADM.USR.01
 e Purpose: Validate that the admin can deactivate a user account
 e Requirements: Admin User Management
@@ -285,10 +261,10 @@ e Priority: High
 e Estimated Time: 3 minutes
 e Setup: Admin is logged in, test user is active
 e Procedure:
-1. Navigate to the User Management section
-2. Select a user account
-3. Click on 'Deactivate'
-4. Attempt to log in with that user's credentials
+Navigate to the User Management section
+Select a user account
+Click on ‘Deactivate’
+Attempt to log in with that user’s credentials
 e Expected Result: Login fails, user is marked as inactive
 e Cleanup: Reactivate user if needed
 7.2 GUILMUSIC_BTN.01
@@ -297,21 +273,17 @@ e Requirements: Music Playback
 e Priority: High
 e Estimated Time: 3 minutes
 e Setup: Song is ready to be played
-
 e Procedure:
 
+— Page 10 —
 
---- Page 10 ---
+Click ‘Play’ and verify audio starts
 
-4.
+Click ‘Pause’ and verify audio stops
 
-Click 'Play' and verify audio starts
+. Click ‘Next’ to skip song
 
-Click 'Pause' and verify audio stops
-
-. Click 'Next' to skip song
-
-Click 'Previous' to return to the previous song
+Click ‘Previous’ to return to the previous song
 
 Expected Result: Music controls respond accordingly
 
@@ -331,19 +303,11 @@ Setup: User is logged in
 
 Procedure:
 
-1.
-
-2.
-
-3.
-
-4.
-
 Open settings or click on the language switcher icon
-Select "Turkish'
+Select "Turkish’
 Verify all UI elements are translated
 
-Switch back to 'English'
+Switch back to ‘English’
 
 Expected Result: UI updates immediately based on selected language
 
@@ -361,16 +325,15 @@ Estimated Time: 3 minutes
 
 Setup: Two or more users with different tag counts
 
-
---- Page 11 ---
+— Page 11 —
 
 e Procedure:
-1. User A performs more tags than User B
-2. Go to leaderboard page
+
+User A performs more tags than User B
+Go to leaderboard page
 e Expected Result: User A is ranked higher than User B
 e Cleanup: None
 7.5 GULSTRT_BIN.01
-
 e Purpose: Verify that the tagging interface appears when 'Start Tagging’ is
 clicked
 
@@ -380,8 +343,9 @@ e Estimated Time: 2 minutes
 e Dependencies: Homepage must load correctly
 e Setup: User is logged in and on the homepage
 e Procedure:
-1. Click on the 'Start Tagging" button
-2. Verify that the tagging panel appears
+
+Click on the 'Start Tagging" button
+Verify that the tagging panel appears
 e Expected Result: Emotion tagging panel appears successfully
 e Cleanup: Return to homepage
 7.6 FORM.REG.O01
@@ -390,16 +354,15 @@ e Requirements: Form Validation
 e Priority: High
 e Estimated Time: 2 minutes
 e Setup: Navigate to registration form
-
 e Procedure:
 
 10
 
+— Page 12 —
 
---- Page 12 ---
+Leave all fields blank
 
-1. Leave all fields blank
-2. Click 'Register'
+Click ‘Register’
 e Expected Result: Error messages displayed for all required fields
 e Cleanup: Refresh form
 7.7 GAM.BADGES.01
@@ -410,8 +373,10 @@ e Estimated Time: 5 minutes
 e Dependencies: GAM.POINTS.01 must pass
 e Setup: User account with less than 10 tags
 e Procedure:
-1. Perform emotion tagging on 10 songs
-2. Navigate to user profile
+
+Perform emotion tagging on 10 songs
+
+Navigate to user profile
 e Expected Result: Badge for tagging 10 songs is displayed
 e Cleanup: None
 7.8 ADM.EXPORT.01
@@ -421,14 +386,14 @@ e Priority: High
 e Estimated Time: 3 minutes
 e Setup: Login as admin
 e Procedure:
-1. Open Admin Dashboard
 
-2. Click on 'Export CSV'
+Open Admin Dashboard
+
+Click on ‘Export CSV’
 
 11
 
-
---- Page 13 ---
+— Page 13 —
 
 e Expected Result: File download is triggered
 
